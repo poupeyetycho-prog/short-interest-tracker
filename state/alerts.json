@@ -1,0 +1,50 @@
+{
+ "BTDR|heads_up|2026-12-09": {
+  "catalyst": "What Drove Bitdeer Technologies Group (NASDAQ:BTDR) Stock Up 17.93% Midweek? - kalkine.ca",
+  "date": "2026-12-09",
+  "pct": 17.93,
+  "pushed": true
+ },
+ "LCID|heads_up|2026-12-10": {
+  "catalyst": "First Phosphate Establishes At-the-Market Programs",
+  "date": "2026-12-10",
+  "pct": 15.56,
+  "pushed": true
+ },
+ "LCID|heads_up|2026-12-11": {
+  "catalyst": "Rivian and Tesla Are Gaining Ground. Lucid Is Going in the Wrong Direction.",
+  "date": "2026-12-11",
+  "pct": 15.56,
+  "pushed": true
+ },
+ "LCID|watch|2026-12-09": {
+  "catalyst": null,
+  "date": "2026-12-09",
+  "pct": 7.33,
+  "pushed": false
+ },
+ "PCT|heads_up|2026-12-09": {
+  "catalyst": "(2nd LD) Seoul shares dip over 1 pct ahead of Fed decision, Nvidia earnings - Yonhap News Agency",
+  "date": "2026-12-09",
+  "pct": 12.8,
+  "pushed": true
+ },
+ "RLAY|watch|2026-12-09": {
+  "catalyst": null,
+  "date": "2026-12-09",
+  "pct": 6.31,
+  "pushed": false
+ },
+ "XRX|heads_up|2026-12-07": {
+  "catalyst": "Xerox Holdings Corporation (XRX) Stock Chart - Stock Titan",
+  "date": "2026-12-07",
+  "pct": 12.37,
+  "pushed": true
+ },
+ "XRX|heads_up|2026-12-09": {
+  "catalyst": "Xerox Holdings Corporation Common Stock (XRX) Stock Price and Data - Business Insider",
+  "date": "2026-12-09",
+  "pct": 14.58,
+  "pushed": true
+ }
+}
