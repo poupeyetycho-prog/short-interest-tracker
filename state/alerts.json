@@ -1,0 +1,74 @@
+{
+ "BTDR|heads_up|2026-12-28": {
+  "catalyst": "BTDR Feb 2027 3.500 call (BTDR270219C00003500) stock historical prices and data - Yahoo Finance UK",
+  "date": "2026-12-28",
+  "pct": 11.65,
+  "pushed": true
+ },
+ "CRML|heads_up|2026-12-28": {
+  "catalyst": "Critical Metals Corp. (CRML) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+  "date": "2026-12-28",
+  "pct": 19.39,
+  "pushed": true
+ },
+ "CRML|heads_up|2026-12-29": {
+  "catalyst": "Critical Metals Corp (CRML) Stock Price, Quote, News & History - Benzinga",
+  "date": "2026-12-29",
+  "pct": 19.39,
+  "pushed": true
+ },
+ "CRML|urgent|2026-12-29": {
+  "catalyst": "Why Critical Metals Stock Popped on Tuesday",
+  "date": "2026-12-29",
+  "pct": 15.81,
+  "pushed": true
+ },
+ "EOSE|heads_up|2026-12-28": {
+  "catalyst": "EOSE Jan 2027 1.000 put (EOSE270122P00001000) stock price, news, quote and history - Yahoo Finance UK",
+  "date": "2026-12-28",
+  "pct": 17.01,
+  "pushed": true
+ },
+ "INDI|heads_up|2026-12-31": {
+  "catalyst": "Sagar Defence Engineering valued at $2.3 billion after India market debut - Reuters",
+  "date": "2026-12-31",
+  "pct": 10.19,
+  "pushed": true
+ },
+ "INDI|heads_up|2027-01-01": {
+  "catalyst": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut - Bloomberg",
+  "date": "2027-01-01",
+  "pct": 10.19,
+  "pushed": true
+ },
+ "UAMY|heads_up|2026-12-28": {
+  "catalyst": "Lower Antimony Prices and Delayed Deliveries Weighed on United States Antimony (UAMY)",
+  "date": "2026-12-28",
+  "pct": 13.87,
+  "pushed": true
+ },
+ "UAMY|heads_up|2026-12-29": {
+  "catalyst": "Market Movers | Winners: TMC, NLST, UAMY | Losers: ATER, INDP, BFLY - Trefis",
+  "date": "2026-12-29",
+  "pct": 13.87,
+  "pushed": true
+ },
+ "XRX|heads_up|2026-12-28": {
+  "catalyst": "US markets today: Will Santa rally continue in Xerox, Kodak shares amid AI-powered cyberattacks? Experts' views, targets - Livemint",
+  "date": "2026-12-28",
+  "pct": 12.45,
+  "pushed": true
+ },
+ "XRX|urgent|2026-12-28": {
+  "catalyst": "Could AI Make Xerox Stock The Next SanDisk? - Forbes",
+  "date": "2026-12-28",
+  "pct": 35.11,
+  "pushed": true
+ },
+ "XRX|urgent|2026-12-29": {
+  "catalyst": "Why Is Xerox Stock Soaring Again Tuesday? - Benzinga",
+  "date": "2026-12-29",
+  "pct": 35.11,
+  "pushed": true
+ }
+}
